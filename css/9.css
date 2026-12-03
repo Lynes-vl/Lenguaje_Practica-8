@@ -1,0 +1,60 @@
+body {
+    height: 100vh;
+    background-image: url("../img/campo.png");
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: black;
+    overflow: hidden;
+}
+
+#jugador {
+    position: absolute;
+    width: 110px;
+    left: 42%;
+    bottom: 18%;
+
+    animation-name: movimiento;
+    animation-duration: 4s;
+    animation-timing-function: ease-in-out;
+    animation-fill-mode: forwards;
+}
+
+@keyframes movimiento {
+    0% {
+        left: 42%;
+        bottom: 18%;
+    }
+    100% {
+        left: 45%;
+        bottom: 36%;
+    }
+}
+
+#balon {
+    position: absolute;
+    width: 42px;
+    left: 49%;
+    bottom: 46%;
+
+    animation-name: Balon;
+    animation-duration: 4s;
+    animation-delay: 4s;
+    animation-timing-function: ease-out;
+    animation-fill-mode: forwards;
+}
+
+@keyframes Balon {
+    0% {
+        left: 49%;
+        bottom: 46%;
+    }
+    50% {
+        left: 50%;
+        bottom: 75%;
+    }
+    100% {
+        left: 51%;
+        bottom: 66%;
+    }
+}

@@ -1,0 +1,33 @@
+.bandera {
+    width: 240px;
+    height: 150px;
+    border: 1px solid black;
+    float: left;
+    margin: 15px;
+}
+
+#b1 {
+    background: linear-gradient(to bottom, yellow 33%, blue 33%, blue 66%, red 66%);
+}
+
+#b2 {
+    background: linear-gradient(to right, red 33%, white 33%, white 66%, blue 66%);
+}
+
+#b3 {
+    background: linear-gradient(to right, green 33%, white 33%, white 66%, red 66%);
+}
+
+#b4 {
+    clear: both;
+    color: white;
+    background: linear-gradient(to bottom, black 33%, red 33%, red 66%, yellow 66%);
+}
+
+#b5 {
+    background: radial-gradient(circle, red 30%, white 1%);
+}
+
+#b6 {
+    background: linear-gradient(to bottom, white 50%, red 50%);
+}

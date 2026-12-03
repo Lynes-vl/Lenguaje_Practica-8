@@ -1,0 +1,21 @@
+#bloque {
+    width: 400px;
+    height: 150px;
+
+    background-color: #6c00fa;
+    border: 4px dotted #5fdff0;
+
+    margin: 50px;
+    padding: 40px;
+
+    color: #72eaff;
+    
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 40px;
+    text-transform: uppercase;
+    
+    display: table-cell;
+    vertical-align: middle;
+
+}

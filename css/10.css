@@ -1,0 +1,100 @@
+* {
+    box-sizing: border-box;
+}
+
+.total {
+    width: 660px;
+    margin: 20px auto;
+}
+
+/* --- CAJA PRINCIPAL --- */
+.foto {
+    width: 300px;
+    height: 200px;
+    margin: 10px;
+    float: left;
+    border: 8px solid white;
+    box-shadow: 1px 1px 2px #ccc;
+    overflow: hidden;
+    position: relative;
+    text-align: center;
+}
+
+.foto img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    transition: all 0.4s ease-in-out;
+}
+
+.foto:hover img {
+    transform: scale(1.1);
+}
+
+.seleccion {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: rgba(219, 127, 8, 0.75);
+    opacity: 0;
+    transition: all 0.4s ease-in-out;
+}
+
+.foto:hover .seleccion {
+    opacity: 1;
+}
+
+.foto h2 {
+    color: white;
+    background-color: rgba(0, 0, 0, 1);
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    padding: 8px;
+    margin-top: 20px;
+
+    transform: translateY(-100px);
+    opacity: 0;
+    transition: all 0.4s ease-in-out;
+}
+
+.foto:hover h2 {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+.foto p {
+    color: white;
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 12px;
+    padding: 5px 15px;
+
+    transform: translateY(100px);
+    opacity: 0;
+    transition: all 0.4s ease-in-out;
+}
+
+.foto:hover p {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+.foto a.info {
+    display: inline-block;
+    text-decoration: none;
+    padding: 6px 12px;
+    background-color: black;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    margin-top: 5px;
+
+    opacity: 0;
+    transition: all 0.4s ease-in-out;
+}
+
+.foto:hover a.info {
+    opacity: 1;
+}

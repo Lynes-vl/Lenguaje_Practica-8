@@ -1,0 +1,21 @@
+#noticia {
+    width: 85%;
+    margin: 20px auto;
+    font-family: Georgia, serif;
+}
+
+.titulo {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.columa1, .columa2, .columa3 {
+    width: 31%;
+    float: left;
+    text-align: justify;
+    margin-right: 3.5%;
+}
+
+.columa3 {
+    margin-right: 0;
+}

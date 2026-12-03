@@ -1,0 +1,19 @@
+#texto {
+    width: 500px;
+    margin: auto;
+    font-family: Georgia, serif;
+}
+
+#redes {
+    position: fixed;
+    top: 40%;
+    right: 20px;
+    width: 50px;
+}
+
+#redes img {
+    display: block;
+    width: 50px;
+    height: 50px;
+    margin-bottom: 5px;
+}
